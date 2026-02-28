@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef3fb;
+}
+
+/* TOP BAR */
+.topbar {
+  background: linear-gradient(to right,#2563eb,#3b82f6);
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-right span {
+  margin-right: 15px;
+}
+
+.top-right img {
+  width: 35px;
+  border-radius: 50%;
+}
+
+/* LAYOUT */
+.main {
+  display: flex;
+}
+
+.sidebar {
+  width: 200px;
+  background: #3b82f6;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar p {
+  margin: 20px 0;
+}
+
+/* CONTENT */
+.content {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  width: 100%;
+}
+
+.projects {
+  width: 65%;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+}
+
+.progress {
+  background: #ddd;
+  border-radius: 10px;
+  height: 10px;
+  margin: 10px 0;
+}
+
+.progress div {
+  height: 10px;
+  background: #3b82f6;
+  border-radius: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 5px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.project-card button {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 7px 15px;
+  border-radius: 5px;
+}
+
+/* ADD PROJECT */
+.add-project {
+  background: white;
+  width: 30%;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.add-project input {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+.add-project button {
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}

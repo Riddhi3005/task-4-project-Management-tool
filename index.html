@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Project Management Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<header class="topbar">
+  <h1>Project Management Tool</h1>
+  <div class="top-right">
+    <span>Dashboard</span>
+    <span>Projects</span>
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+  </div>
+</header>
+
+<div class="main">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <p>📊 Dashboard</p>
+    <p>📁 Projects</p>
+  </aside>
+
+  <!-- CONTENT -->
+  <section class="content">
+
+    <div class="projects">
+      <div class="projects-header">
+        <h2>My Projects</h2>
+        <select>
+          <option>All Projects</option>
+        </select>
+      </div>
+
+      <!-- PROJECT 1 -->
+      <div class="project-card">
+        <div class="title">
+          <h3>Website Redesign</h3>
+          <span>50%</span>
+        </div>
+        <div class="progress"><div style="width:50%"></div></div>
+        <ul>
+          <li>✔ Design new homepage</li>
+          <li>⬜ Update contact page <span>Due: 2024-04-25</span></li>
+          <li>⬜ Write blog post <span>Due: 2024-04-30</span></li>
+        </ul>
+        <button>Add Task</button>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card">
+        <div class="title">
+          <h3>Mobile App Development</h3>
+          <span>25%</span>
+        </div>
+        <div class="progress"><div style="width:25%"></div></div>
+        <ul>
+          <li>✔ Develop login screen <span>Due: 2024-04-28</span></li>
+          <li>⬜ Fix bugs in the app <span>Due: 2024-05-02</span></li>
+        </ul>
+        <button>Add Task</button>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card">
+        <div class="title">
+          <h3>Marketing Campaign</h3>
+          <span>0%</span>
+        </div>
+        <div class="progress"><div style="width:0%"></div></div>
+        <ul>
+          <li>⬜ Not started</li>
+        </ul>
+        <button>Add Task</button>
+      </div>
+
+    </div>
+
+    <!-- ADD PROJECT -->
+    <div class="add-project">
+      <h2>Add New Project</h2>
+      <input type="text" placeholder="Project Name">
+      <input type="text" placeholder="Task Description">
+      <input type="date">
+      <button>Add Project</button>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>
